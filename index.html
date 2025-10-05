@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thả Đèn Trời</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="stars" id="stars"></div>
+  <img class="moon" src="./style/img/moon.png" alt="Moon">
+  <div id="lanternsContainer"></div>
+  <div id="overlay"></div>
+
+  <div id="popup">
+    <p id="popupText"></p>
+    <img id="popupImg" src="" alt="popup image">
+    <br>
+    <button onclick="closePopup()">Đóng</button>
+  </div>
+
+  <button id="releaseBtn">Thả đèn</button>
+  <button id="stopBtn" style="display:none;">Dừng</button>
+
+  <audio id="bgMusic" src="./style/nhac.mp3" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
